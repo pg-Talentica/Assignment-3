@@ -7,7 +7,7 @@ The global task list is managed in the root component and passed down as props.
 ---
 
 ## Component Hierarchy
-
+```
 App
 ├── AddTaskForm (input for new tasks)
 ├── Column (To Do)
@@ -16,8 +16,7 @@ App
 │   └── TaskCard(s)
 └── Column (Done)
     └── TaskCard(s)
-
----
+```
 
 ## State Management
 - State lives in `App.tsx` using `useLocalStorage` hook.
@@ -41,7 +40,7 @@ App
 
 ## Drag & Drop Implementation
 
-- No external libraries (as per assignment).
+- No external libraries (was stated in the requirement).
 
 - Uses HTML5 Drag and Drop API:
 
@@ -51,12 +50,5 @@ App
 
 - Column listens to onDrop, reads taskId, updates task status
 
-## Why this approach?
-
-- Minimal and native solution.
-
-- No dependency overhead.
-
-- Perfectly suited for a 3-column fixed layout.
 
 

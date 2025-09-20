@@ -13,30 +13,11 @@ Tasks are persisted in **localStorage** (no backend).
 - Delete tasks from any column
 - Data persisted in `localStorage`
 
----
-
-## 📂 Project Structure
-src/
-components/
-Column.tsx # Column component
-TaskCard.tsx # Individual task card
-AddTaskForm.tsx # Input for adding tasks
-hooks/
-useLocalStorage.ts # LocalStorage persistence hook
-types/
-task.ts # Task and TaskStatus type definitions
-App.tsx
-index.tsx
-styles.css
-global.d.ts
-
----
-
 ## ⚙️ Installation & Run
 ```bash
 # Clone repository
-git clone <your-repo-url>
-cd flowboard
+git clone https://github.com/pg-Talentica/Assignment-3.git
+cd Assignment-3
 
 # Install dependencies
 npm install
@@ -55,26 +36,6 @@ TypeScript
 HTML5 Drag & Drop API
 
 localStorage (persistence)
-
----
-
-## 📄 `PROJECT_STRUCTURE.md`
-```md
-# Project Structure
-
-src/
-components/
-AddTaskForm.tsx → Input field + button to add new tasks
-TaskCard.tsx → Represents a single draggable task
-Column.tsx → Represents one of the board columns
-hooks/
-useLocalStorage.ts → Custom hook for state persistence
-types/
-task.ts → TypeScript types for Task and TaskStatus
-App.tsx → Root component, orchestrates state
-index.tsx → Application entry point
-styles.css → Global styling
-global.d.ts → Type declaration for CSS imports
 
 ---
 

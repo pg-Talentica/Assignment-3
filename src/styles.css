@@ -22,29 +22,29 @@ body, html, #root {
 
 .add-task-form {
   display: flex;
-  gap: 8px;
-  padding: 12px;
+  gap: 0.5rem;
+  padding: 0.75rem;
   background: #ffffff;
-  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  box-shadow: 0 0.125rem 0.375rem rgba(0,0,0,0.1);
   z-index: 1;
 }
 
 .add-task-form input {
   flex: 1;
-  padding: 10px;
+  padding: 0.625rem;
   border-radius: 6px;
-  border: 1px solid #ccc;
+  border: 0.0625rem solid #ccc;
   outline: none;
   transition: border-color 0.2s, box-shadow 0.2s;
 }
 
 .add-task-form input:focus {
   border-color: #0077ff;
-  box-shadow: 0 0 4px rgba(0, 119, 255, 0.3);
+  box-shadow: 0 0 0.25rem rgba(0, 119, 255, 0.3);
 }
 
 .add-task-form button {
-  padding: 10px 16px;
+  padding: 0.625rem 1rem;
   border: none;
   border-radius: 6px;
   background: #0077ff;
@@ -59,11 +59,11 @@ body, html, #root {
 }
 
 .columns {
-  flex: 1;                 
+  flex: 1;
   display: flex;
-  gap: 20px;
-  padding: 20px;
-  overflow: hidden;         
+  gap: 1.25rem;
+  padding: 1.25rem;
+  overflow: hidden;
   width: 100%;
   min-width: 0;
 }
@@ -73,20 +73,20 @@ body, html, #root {
   min-width: 0;
   display: flex;
   flex-direction: column;
-  padding: 12px;
+  padding: 0.75rem;
   border-radius: 10px;
   height: 100%;
   overflow-y: auto;
   scrollbar-width: thin;
+}
 
-  .heading{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    background-color: lightblue;
-    border-top-left-radius: 10px;
-    border-top-right-radius: 10px;
-  }
+.column-wrapper .heading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: lightblue;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
 }
 
 .column {
@@ -94,17 +94,16 @@ body, html, #root {
   min-width: 0;
   display: flex;
   flex-direction: column;
-  padding: 12px;
+  padding: 0.75rem;
   border-bottom-left-radius: 10px;
   border-bottom-right-radius: 10px;
-  /* border-radius: 10px; */
   height: 100%;
   overflow-y: auto;
   scrollbar-width: thin;
 }
 
 .column::-webkit-scrollbar {
-  width: 6px;
+  width: 0.375rem;
 }
 
 .column::-webkit-scrollbar-thumb {
@@ -125,20 +124,25 @@ body, html, #root {
 }
 
 .column h2 {
+  position: sticky;
+  top: 0;
+  background: inherit;
+  padding: 0.5rem 0;
+  margin: 0 0 0.625rem 0;
   text-align: center;
-  margin-bottom: 10px;
   font-size: 1.2rem;
   font-weight: bold;
   color: #444;
+  z-index: 2;
 }
 
 .task-card {
   background: white;
-  padding: 10px;
-  margin: 6px 0;
+  padding: 0.625rem;
+  margin: 0.375rem 0;
   border-radius: 8px;
-  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
-  border-left: 5px solid #0077ff;
+  box-shadow: 0 0.125rem 0.375rem rgba(0,0,0,0.15);
+  border-left: 0.3125rem solid #0077ff;
   cursor: grab;
   transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
@@ -149,7 +153,7 @@ body, html, #root {
 
 .task-card:hover {
   transform: scale(1.02);
-  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  box-shadow: 0 0.25rem 0.5rem rgba(0,0,0,0.2);
 }
 
 .task-card p {
@@ -161,11 +165,11 @@ body, html, #root {
 .task-actions {
   display: flex;
   justify-content: flex-end;
-  margin-top: 6px;
+  margin-top: 0.375rem;
 }
 
 .task-actions button {
-  padding: 4px 8px;
+  padding: 0.25rem 0.5rem;
   border: none;
   border-radius: 6px;
   background: #ff4d4d;
